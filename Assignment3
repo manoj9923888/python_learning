@@ -1,0 +1,26 @@
+'''
+def factorial(n):
+    if n == 0 or n == 1:
+        return 1
+    else:
+        return n * factorial(n - 1)
+
+# Take input from user
+number = int(input("Enter a number: "))
+result = factorial(number)
+print(f"Factorial of {number} is: {result}")
+'''
+import math
+
+
+number = float(input("Enter a number: "))
+
+
+square_root = math.sqrt(number)
+logarithm = math.log(number)      
+sine_value = math.sin(number)    
+
+
+print(f"\nSquare root: {square_root}")
+print(f"Logarithm: {logarithm}")
+print(f"Sine: {sine_value}")
